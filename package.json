@@ -42,6 +42,6 @@
     "markdownlint-cli2": "^0.24.2",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.1"
   }
 }
