@@ -4,7 +4,7 @@ import { defineConfig } from "astro/config";
 
 export default defineConfig({
   site: process.env.SITE_URL ?? "https://0-draft.github.io",
-  base: process.env.BASE_PATH ?? "/wtfe2/",
+  base: process.env.BASE_PATH ?? "/engineering-comics/",
   trailingSlash: "always",
   integrations: [
     sitemap({

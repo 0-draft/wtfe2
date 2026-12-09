@@ -46,9 +46,9 @@ for (const lang of ["", "ja/"] as const) {
 test("the language switch leads to the same page in the other language", async ({ page }) => {
   await page.goto("comics/xkcd-1172-workflow/");
   await page.getByRole("link", { name: "日本語" }).click();
-  await expect(page).toHaveURL(/\/wtfe2\/ja\/comics\/xkcd-1172-workflow\/$/);
+  await expect(page).toHaveURL(/\/engineering-comics\/ja\/comics\/xkcd-1172-workflow\/$/);
   await page.getByRole("link", { name: "English" }).click();
-  await expect(page).toHaveURL(/\/wtfe2\/comics\/xkcd-1172-workflow\/$/);
+  await expect(page).toHaveURL(/\/engineering-comics\/comics\/xkcd-1172-workflow\/$/);
 });
 
 test("Japanese pages letter over the clean plate, English pages show the original", async ({ page }) => {

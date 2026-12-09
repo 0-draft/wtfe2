@@ -2,11 +2,11 @@
 
 **Comics about the strange job of building software, read in English and Japanese.** Strips whose license allows adaptation or translation get Japanese lettering drawn into the art; the rest are retold in our own words. Every page leads with what to take away from it. The ² is for the two languages.
 
-[![site](https://img.shields.io/badge/read-the%20comics-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/)
-[![日本語](https://img.shields.io/badge/日本語版-読む-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/ja/)
-[![comics](https://img.shields.io/badge/lettered-39%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/#translated)
-[![explained](https://img.shields.io/badge/explained-9%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/#explained)
-[![CI](https://img.shields.io/github/actions/workflow/status/0-draft/wtfe2/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17150f)](https://github.com/0-draft/wtfe2/actions/workflows/ci.yml)
+[![site](https://img.shields.io/badge/read-the%20comics-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/)
+[![日本語](https://img.shields.io/badge/日本語版-読む-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/ja/)
+[![comics](https://img.shields.io/badge/lettered-39%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/#translated)
+[![explained](https://img.shields.io/badge/explained-9%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/#explained)
+[![CI](https://img.shields.io/github/actions/workflow/status/0-draft/engineering-comics/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17150f)](https://github.com/0-draft/engineering-comics/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/code-MIT-5c5f64?style=for-the-badge&labelColor=17150f)](./LICENSE)
 
 **English** • [日本語](./README.ja.md)
@@ -81,7 +81,7 @@ Requires Node 24+ and pnpm.
 
 ```sh
 pnpm install
-pnpm dev            # http://localhost:4321/wtfe2/
+pnpm dev            # http://localhost:4321/engineering-comics/
 pnpm build          # plates, thumbnails, then the static site in dist/
 pnpm validate:data  # schema, image sizes, region bounds, license rules
 pnpm test           # unit tests (Vitest)
@@ -97,4 +97,4 @@ Every push and pull request runs Biome, markdownlint, `astro check`, Vitest, the
 - Text written for this site (notes, descriptions, interface): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Translations of a comic follow that comic's license.
 - Comics belong to their creators. Each page names the original, its author and its license, and adapted images are shared under the original's license.
 
-If you made one of these comics and want something changed or removed, [open an issue](https://github.com/0-draft/wtfe2/issues). Requests from creators come first.
+If you made one of these comics and want something changed or removed, [open an issue](https://github.com/0-draft/engineering-comics/issues). Requests from creators come first.

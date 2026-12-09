@@ -147,8 +147,8 @@ jobs:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: dist
-          path: dist/wtfe2
-      # The site is built for the /wtfe2/ project path, so serve dist/ as the root and the pages under it.
+          path: dist/engineering-comics
+      # The site is built for the /engineering-comics/ project path, so serve dist/ as the root and the pages under it.
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --offline --no-progress --root-dir "${{ github.workspace }}/dist" 'dist/**/*.html'

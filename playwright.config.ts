@@ -11,7 +11,7 @@ export default defineConfig({
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
-  use: { baseURL: `${origin}/wtfe2/`, trace: "retain-on-failure" },
+  use: { baseURL: `${origin}/engineering-comics/`, trace: "retain-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "mobile", use: { ...devices["Pixel 7"] } },
@@ -20,7 +20,7 @@ export default defineConfig({
     ? []
     : {
         command: "pnpm exec astro preview --port 4472 --host 127.0.0.1 --ignore-lock",
-        url: `${origin}/wtfe2/`,
+        url: `${origin}/engineering-comics/`,
         reuseExistingServer: !process.env.CI,
       },
 });

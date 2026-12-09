@@ -1,4 +1,4 @@
-# wtfe2
+# engineering-comics (wtfe2)
 
 Bilingual (English default, Japanese at `/ja/`) Astro site that introduces webcomics about software work. Read `README.md` first.
 

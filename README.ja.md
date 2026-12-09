@@ -2,11 +2,11 @@
 
 **ソフトウェアを作るという奇妙な仕事を描いた漫画を、英語と日本語で読むサイト。** ライセンスが改変か翻訳を認めている作品は、絵の中の描き文字を日本語に差し替える。それ以外の作品は、自分たちの言葉で筋書きを書いて解説する。どのページも、先頭に「ここから学べること」を置く。名前の ² は二か国語の意味。
 
-[![site](https://img.shields.io/badge/read-the%20comics-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/)
-[![日本語](https://img.shields.io/badge/日本語版-読む-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/ja/)
-[![comics](https://img.shields.io/badge/lettered-39%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/ja/#translated)
-[![explained](https://img.shields.io/badge/explained-9%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/wtfe2/ja/#explained)
-[![CI](https://img.shields.io/github/actions/workflow/status/0-draft/wtfe2/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17150f)](https://github.com/0-draft/wtfe2/actions/workflows/ci.yml)
+[![site](https://img.shields.io/badge/read-the%20comics-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/)
+[![日本語](https://img.shields.io/badge/日本語版-読む-c9352a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/ja/)
+[![comics](https://img.shields.io/badge/lettered-39%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/ja/#translated)
+[![explained](https://img.shields.io/badge/explained-9%20strips-ffd94a?style=for-the-badge&labelColor=17150f)](https://0-draft.github.io/engineering-comics/ja/#explained)
+[![CI](https://img.shields.io/github/actions/workflow/status/0-draft/engineering-comics/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17150f)](https://github.com/0-draft/engineering-comics/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/code-MIT-5c5f64?style=for-the-badge&labelColor=17150f)](./LICENSE)
 
 [English](./README.md) • **日本語**
@@ -81,7 +81,7 @@ Node 24 以上と pnpm が必要。
 
 ```sh
 pnpm install
-pnpm dev            # http://localhost:4321/wtfe2/
+pnpm dev            # http://localhost:4321/engineering-comics/
 pnpm build          # プレート、サムネイル、dist/ に静的サイト
 pnpm validate:data  # スキーマ、画像サイズ、領域の範囲、ライセンスの規則
 pnpm test           # ユニットテスト (Vitest)
@@ -97,4 +97,4 @@ push と pull request のたびに、Biome、markdownlint、`astro check`、Vite
 - このサイトのために書いた文章 (解説、紹介文、画面の文言): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja)。漫画の翻訳は、その作品のライセンスに従う。
 - 漫画の権利は各作者にある。各ページに原作、作者、ライセンスを記載し、翻案した画像は原作と同じライセンスで公開する。
 
-ここに載っている漫画の作者で、変更や削除を希望する場合は [issue を立ててほしい](https://github.com/0-draft/wtfe2/issues)。作者からの依頼を最優先で扱う。
+ここに載っている漫画の作者で、変更や削除を希望する場合は [issue を立ててほしい](https://github.com/0-draft/engineering-comics/issues)。作者からの依頼を最優先で扱う。

@@ -24,7 +24,7 @@ let overflowing = 0;
 
 for (const comic of await loadComics()) {
   if (only.size > 0 && !only.has(comic.slug)) continue;
-  await page.goto(`${origin}/wtfe2/ja/comics/${comic.slug}/`);
+  await page.goto(`${origin}/engineering-comics/ja/comics/${comic.slug}/`);
   await page.$$eval("[data-region] .l__t", (els) =>
     Promise.all(
       els.map((t) => {

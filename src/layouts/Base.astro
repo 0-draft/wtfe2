@@ -25,7 +25,7 @@ const site = Astro.site!;
 const canonical = new URL(href(lang, path), site).toString();
 const alt = (l: Lang) => new URL(href(l, path), site).toString();
 const ogImage = image ? new URL(image, site).toString() : undefined;
-const repo = "https://github.com/0-draft/wtfe2";
+const repo = "https://github.com/0-draft/engineering-comics";
 const nav = [
   { path: "", label: t.navComics, match: (p: string) => p === "" || p.startsWith("comics/") },
   { path: "sites/", label: t.navSites, match: (p: string) => p.startsWith("sites/") },
